@@ -21,6 +21,7 @@
 | host      | integer   | not null, foreign key |
 | title    | string    | not null|
 | link | string | not null |
+| image | string | |
 | description | string | not null |
 | open | boolean | not null default value = false |
 | category | string | not null |
