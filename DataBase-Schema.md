@@ -28,7 +28,7 @@
 | startDate | date | not null |
 | endDate | date | not null | 
 | startTime | time | not null |
-| endTime | time | noty null |
+| endTime | time | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
