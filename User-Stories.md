@@ -126,7 +126,7 @@ As a User, I would like to be able to RSVP for a Hangout so I can attend the Han
 **User Story**  
 As a User, I want to be able to see the number of RSVPs a Hangout has so I can know the number of people who will be there.  
 **Acceptance Criteria**  
--[ ]  A logged in User can see a count of RSVPs an event has above the RSVP button.
+- [ ]  A logged in User can see a count of RSVPs an event has above the RSVP button.
 
 ### Host Reading RSVP's  
 **User Story**  
