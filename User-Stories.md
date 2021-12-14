@@ -114,81 +114,6 @@ As a User, I would like to be able to delete a Hangout so I can remove them off 
 - [ ] A confirm delete modal will pop up upon first press, confirming the User really wants to delete the Hangout.
 - [ ] The User will be redirected back to the home page after deleting a Hangout.
 
-## RSVP
-
-### Creating an RSVP
-**User Story**  
-As a User, I would like to be able to RSVP for a Hangout so I can attend the Hangout when it happens.  
-**Acceptance Criteria**  
-- [ ] A logged in User can click a button on a Hangout's detail page to RSVP them for the Hangout.
-
-### Reading RSVP's  
-**User Story**  
-As a User, I want to be able to see the number of RSVPs a Hangout has so I can know the number of people who will be there.  
-**Acceptance Criteria**  
-- [ ]  A logged in User can see a count of RSVPs an event has above the RSVP button.
-
-### Host Reading RSVP's  
-**User Story**  
-### Replace default README File  
-**User Story**  
-As a Project Manager, I want to see a completed Readme file so that I can understand more about your project.   
-**Acceptance Criteria**
-- [ ] Readme located at the root of your project has been updated with info from the wiki.  
-
-### Replace default favicon File    
-**User Story**  
-As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs.   
-**Acceptance Criteria**  
-- [ ] Favicon has been updated from the default icon provided by the project starter.
-
-### Deploy for the first time  
-**User Story**  
-As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.   
-**Acceptance Criteria**  
-- [ ] The cloned starter app has been deployed to Heroku.
-
-### Create About Links on the Home Page  
-**User Story**  
-As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project.   
-**Acceptance Criteria**  
-- [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application
-
-
-## Hangouts
-### Creating a Hangout  
-**User Story**  
-As a User, I would like to be able create a new Hangout and advertise it so others can RSVP on the site.  
-**Acceptance Criteria**
-- [ ] A logged in User can click a button to setup a Hangout.
-- [ ] When the button is clicked, a form loads to fill out the details for the new Hangout.
-- [ ] If a field is improperly filled out or left blank, an error handler will alert the User to correct the mistake.
-- [ ] If all fields are valid, the form will submit and a new Hangout will be created.
-- [ ] The User will be redirected to their new Hangout's detail page.
-
-### Viewing Other Hangouts  
-**User Story**  
-As a User, I would like to be able to view upcoming Hangouts so I can RSVP for ones that interest me.  
-**Acceptance Criteria**  
-- [ ] Any User can view upcoming Hangouts and filter them by category on the main page.
-- [ ] Any User can search for a Hangout by name or by category in a search bar at the top of the site.
-- [ ] A logged in User can click on a Hangout in order to view all the details about the Hangout.
-
-### Updating A Hangout
-**User Story**  
-As a User, I would like to be able to edit my created Hangouts so I can update the information about them.  
-**Acceptance Criteria**  
-- [ ] A logged in User can click on a Hangout they created in order to edit the picture, description, start date, start time, end date, and/or end time.
-- [ ] A logged in User editing their Hangouts' details will know if the new information they submit is valid by providing error handlers on submission.
-- [ ] A logged in User will be redirected back to the Hangout they were editing after successfully submitting the edit.
-
-### Deleting a Hangout  
-**User Story**
-As a User, I would like to be able to delete a Hangout so I can remove them off the site if I no longer plan on hosting them.  
-**Acceptance Criteria**  
-- [ ] A logged in User can click on a Hangout and press a delete button in order to delete the Hangout from the application.
-- [ ] A confirm delete modal will pop up upon first press, confirming the User really wants to delete the Hangout.
-- [ ] The User will be redirected back to the home page after deleting a Hangout.
 
 ## RSVP
 
@@ -235,6 +160,15 @@ As a User, I want to be able to delete a Bookmark so I no longer express interes
 - [ ] A logged in User can see a delete button on each Hangout they have bookmarked on their profile page.  
 - [ ] The User can click the delete button and remove the Hangout from their bookmarked Hangouts.
 
+## User Profile Pages
+
+### Profile Page Viewing  
+**User Story**  
+As a User, I want to view my Profile Page so I can see my hosted Hangouts, RSVP'd Hangouts, and Bookmarked Hangouts so I know what hangouts I have/ want to RSVP for.  
+- [ ] A logged in User can click their profile icon in the top right and it navigates them to their Profile Page. 
+- [ ] On their profile page, the User can see the Hangouts they have hosted, as well as the ones they have RSVP'd for or Bookmarked.
+- [ ] The User can edit some of their information, such as first name, discord handle, and profile photo.   
+
 ## Categories  
 
 ### Filtering by Categories  
@@ -260,6 +194,8 @@ As a User, I want to be able to search for Hangouts by a specific Category so I 
 **Acceptance Criteria**  
 -[ ] If a User types into the search bar a Category of Hangout, it will query for 5 random Hangouts that are of the inputted Category and display them in a drop down list.
 -[ ] A User can click on one of the displayed Hangouts in the drop down list and load the Hangout's Detail Page.
+
+
 
 
 
