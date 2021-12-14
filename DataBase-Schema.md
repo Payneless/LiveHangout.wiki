@@ -6,7 +6,7 @@
 | id          | integer   | not null, primary key |
 | discordHandle | string  | not null, unique |
 |fName         | string  | not null
-|profilePhoto | string | |
+|profilePhoto | varchar | |
 | hashedPassword | string | not null |
 | email | string | not null, unique |
 | createdAt | datetime | not null |
