@@ -9,8 +9,8 @@
 |profilePhoto | varchar | |
 | hashedPassword | string | not null |
 | email | string | not null, unique |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 # Database Schema
 
@@ -29,8 +29,8 @@
 | endDate | date | not null | 
 | startTime | time | not null |
 | endTime | time | not null |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 * `host` references `users` table
 
@@ -40,8 +40,8 @@
 | id          | integer   | not null, primary key |
 | userId | integer  | not null, foreign key |
 |hangoutId  | integer  | not null, foreign key|
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 * `hangoutId` references `hangouts` table
 * `userId` references `users` table
@@ -52,8 +52,8 @@
 | id          | integer   | not null, primary key |
 | userId | integer  | not null, foreign key |
 |hangoutId  | integer  | not null, foreign key|
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 * `hangoutId` references `hangouts` table
 * `userId` references `users` table
