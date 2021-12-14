@@ -1,5 +1,7 @@
 # Database Schema
 
+<img src="https://i.ibb.co/vBywdKR/livehangoutsdiagram.png" alt="livehangoutsdiagram" border="0">
+
 # `users`
 | column name | data type | details |
 | ------------|-----------|---------|
@@ -57,3 +59,4 @@
 
 * `hangoutId` references `hangouts` table
 * `userId` references `users` table
+
