@@ -25,9 +25,13 @@ LiveHangout is a clone of EventBrite tailored to Online Hosted Events. The site 
 * A User can see what Hangouts they have Bookmarked on their profile page.
 * A User can delete a Bookmark for a Hangout. 
 
-## 6. Categories
+## 6. User Profiles
+* A User can click on their profile image in the top-right of the site and view their Profile Page.
+* A User can view their Hangouts the created, Hangouts RSVP'd for, and Hangouts Bookmarked.
+
+## 7. Categories
 * A User can filter a most popular Hangouts and random selection of Hangouts by categories.
 
-## 7. Search
+## 8. Search
 * A User can search for a Hangout by name using the search Bar.
 * A User can also search by category for Hangouts of that category.
